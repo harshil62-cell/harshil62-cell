@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Harshil Vasani</h1>
 <p align="center">
-  <i>Software Developer Intern | MCA Graduate | Backend Enthusiast</i>
+  <i>Software Developer | MCA Graduate | Backend Enthusiast</i>
 </p>
 
 ---
@@ -12,7 +12,6 @@
 - 📘 Completed **B.Sc. in Mathematics** from **Mithibai College, Mumbai** (2019–2022)  
   ⤷ Topped in the final year with **8.33 CGPA**.
 - 💻 I’ve interned as a **Software Developer Intern** at **IT Idol Technologies** (Dec 2024–June 2025).
-- 🔁 I’m transitioning from **Spring Boot** to **Node.js** for better backend opportunities as a fresher.
 - 💡 I enjoy solving DSA problems and building backend-heavy applications.
 - 🌱 Currently learning **Node.js**, revising **React.js**, and preparing **DSA in Java**.
 - 📚 I’ve also explored research with a paper on **relationship stability prediction using communication patterns**.
