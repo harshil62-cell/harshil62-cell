@@ -42,7 +42,7 @@
 ### 📫 Connect with Me
 
 - ✉️ Email: harshil2461@gmail.com  
-- 💼 LinkedIn: [linkedin.com/in/harshil-vasani-mca](https://www.linkedin.com/in/harshilvasani)
+- 💼 LinkedIn: [linkedin.com/in/harshil-vasani-mca](https://www.linkedin.com/in/harshil-vasani-mca)
 
 
 ---
