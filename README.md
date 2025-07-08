@@ -7,7 +7,7 @@
 
 ### 🚀 About Me
 
-- 🎓 I’m currently pursuing MCA from **Sardar Patel Institute of Technology, Mumbai** (2023-2025).
+- 🎓 Completed **MCA** from **Sardar Patel Institute of Technology, Mumbai** with **9.05 CGPA** (2023-2025).
 - 🏆 Secured **AIR 92** with **99.546 percentile** in **MAH-MCA-CET 2023**.
 - 📘 Completed **B.Sc. in Mathematics** from **Mithibai College, Mumbai** (2019–2022)  
   ⤷ Topped in the final year with **8.33 CGPA**.
