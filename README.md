@@ -20,7 +20,7 @@
 
 ### 🛠️ Tech Stack
 
-- 💻 Languages: `Java`, `JavaScript`, `HTML`, `CSS`
+- 💻 Languages: `Java`, `JavaScript`
 - 🌐 Frontend: `React.js`, `Redux Toolkit`
 - 🔙 Backend: `Spring Boot`, `Express.js`, `Node.js`
 - 🛢️ Database: `MySQL`, `MongoDB`
