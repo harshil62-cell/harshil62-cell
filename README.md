@@ -1,52 +1,41 @@
-<h1 align="center">Hi 👋, I'm Harshil Vasani</h1>
-<p align="center">
-  <i>Software Developer | MCA Graduate | Backend Enthusiast</i>
-</p>
+# Harshil Vasani
 
----
+Software Developer | Backend Development
 
-### 🚀 About Me
+I'm a Software Developer primarily interested in backend
+engineering. I work with Node.js, Express.js, TypeScript,
+and databases.
 
-- 🎓 Completed **MCA** from **Sardar Patel Institute of Technology, Mumbai** with **9.05 CGPA** (2023-2025).
-- 🏆 Secured **AIR 92** with **99.546 percentile** in **MAH-MCA-CET 2023**.
-- 📘 Completed **B.Sc. in Mathematics** from **Mithibai College, Mumbai** (2019–2022)  
-  ⤷ Topped in the final year with **8.33 CGPA**.
-- 💻 I’ve interned as a **Software Developer Intern** at **IT Idol Technologies** (Dec 2024–June 2025).
-- 💡 I enjoy solving DSA problems and building backend-heavy applications.
-- 🌱 Currently learning **Node.js**, revising **React.js**, and preparing **DSA in Java**.
-- 📚 I’ve also explored research with a paper on **relationship stability prediction using communication patterns**.
+Currently working on the redevelopment of Helperplace.com,
+where I'm involved in rebuilding backend APIs, improving
+application performance, and maintaining existing systems.
 
----
+## What I work with
 
-### 🛠️ Tech Stack
+- Languages: JavaScript, TypeScript, C++, Java
+- Backend: Node.js, Express.js
+- Databases: MySQL, MongoDB, PostgreSQL
+- Caching: Redis
+- Frontend: React, Redux Toolkit, Angular
+- Tools: Git, Postman, Swagger
 
-- 💻 Languages: `Java`, `JavaScript`
-- 🌐 Frontend: `React.js`, `Redux Toolkit`
-- 🔙 Backend: `Spring Boot`, `Express.js`, `Node.js`
-- 🛢️ Database: `MySQL`, `MongoDB`
-- ☁️ Learning: `Cloud Basics`, `System Design`, `GitHub Actions (CI/CD)`
-- ⚙️ Tools: `Git`, `VS Code`, `IntelliJ`, `Postman`
+## Currently learning
 
----
+- Data Structures and Algorithms
+- Backend architecture and system design
+- Database internals
 
-<!-- ### 📈 GitHub Stats
+## Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HarshilVasani&show_icons=true&theme=github_dark" alt="Harshil's GitHub stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshilVasani&layout=compact&theme=github_dark" alt="Harshil's Top Languages" />
-</p>
+- Codexa – A coding platform with online code execution using Judge0 (ongoing).
+- Contact Manager API – REST API built with Node.js, Express.js and MongoDB.
 
---- -->
+## Education
 
-### 📫 Connect with Me
+- MCA, Sardar Patel Institute of Technology (2023–2025)
+- B.Sc. Mathematics, Mithibai College (2019–2022)
 
-- ✉️ Email: harshil2461@gmail.com  
-- 💼 LinkedIn: [linkedin.com/in/harshil-vasani-mca](https://www.linkedin.com/in/harshil-vasani-mca)
+## Connect
 
-
----
-
-### ⚡ Fun Fact
-> I love backend development more than styling the frontend — I let CSS live in peace 😄
-
+- [LinkedIn](https://www.linkedin.com/in/harshil-vasani-mca)
+- [Email](mailto:harshil2461@gmail.com)
